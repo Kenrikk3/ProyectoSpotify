@@ -81,7 +81,7 @@ public class MainActivity2 extends AppCompatActivity {
             SoundHelper.playError(this);
             new AlertDialog.Builder(this)
                     .setTitle("Credenciales Incorrectas")
-                    .setMessage("El usuario o la contrasena son incorrectos.\n\nPistas de acceso autorizadas:\n- Usuario: kenrikk | Clave: spotify2026\n- Usuario: spotify | Clave: 1234\n- Usuario: admin | Clave: admin")
+                    .setMessage("El usuario o la contraseña son incorrectos.")
                     .setIcon(android.R.drawable.ic_dialog_alert)
                     .setPositiveButton("Reintentar", null)
                     .show();
