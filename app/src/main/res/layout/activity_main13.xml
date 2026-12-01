@@ -211,7 +211,7 @@
                         android:background="#FFFFFF"
                         android:contentDescription="Código QR del Proyecto"
                         android:padding="8dp"
-                        app:srcCompat="@drawable/ic_qr_code" />
+                        app:srcCompat="@drawable/qrcode_funcional" />
 
                     <TextView
                         android:layout_width="wrap_content"
