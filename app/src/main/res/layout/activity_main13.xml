@@ -182,7 +182,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="kevrojas@361gmail.com / Riobamba - Ecuador"
+                            android:text="kevrojas361@gmail.com / Riobamba - Ecuador"
                             android:textColor="#DDDDDD"
                             android:textSize="14sp" />
                     </LinearLayout>
